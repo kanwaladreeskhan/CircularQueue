@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\bin\Debug\CircularQueue.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\bin\Debug\CircularQueue.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\bin\Debug\CircularQueue.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\obj\Debug\CircularQueue.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\obj\Debug\CircularQueue.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\obj\Debug\CircularQueue.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\CircularQueue\CircularQueue\obj\Debug\CircularQueue.pdb
